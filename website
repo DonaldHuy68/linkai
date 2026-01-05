@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>LINK AI – Prompt Agency</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LINK AI – Prompt Agency giúp SME triển khai AI bằng Prompt, Workflow và AI Agent.">
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#0b1c2d; color:#fff;}
+section {padding:60px 10%;}
+h1,h2 {color:#4cc9f0;}
+.btn {background:#4cc9f0;color:#000;padding:12px 24px;text-decoration:none;border-radius:6px;}
+.card {background:#12263f;padding:20px;border-radius:10px;margin-top:20px;}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>LINK AI</h1>
+<p><strong>Prompt Agency</strong> – Biến AI thành công cụ tạo giá trị thực cho SME.</p>
+<a class="btn" href="#contact">Liên hệ tư vấn</a>
+</section>
+
+<section>
+<h2>Dịch vụ chính</h2>
+<div class="card">
+<ul>
+<li>Prompt Engineering theo ngành</li>
+<li>AI Workflow & Automation</li>
+<li>AI Agent cho Sales – CSKH – SEO</li>
+<li>AI Knowledge System cho doanh nghiệp</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Quy trình triển khai</h2>
+<div class="card">
+<ol>
+<li>Phân tích nghiệp vụ</li>
+<li>Thiết kế Prompt & Logic</li>
+<li>Triển khai AI Workflow</li>
+<li>Bàn giao & đào tạo</li>
+</ol>
+</div>
+</section>
+
+<section id="contact">
+<h2>Liên hệ</h2>
+<div class="card">
+<p>Email: contact@linkai.vn (demo)</p>
+<p>Hotline: 090x xxx xxx</p>
+</div>
+</section>
+
+</body>
+</html>
